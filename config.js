@@ -5,33 +5,33 @@
 const VIP_CONFIG = {
 
     // Channel Name
-    channelName: "GOLDY CRICKET 🏆",
+    channelName: "REDLOTUS365🏆",
     // Loader Text
-    loaderText: "GOLDY CRICKET",
+    loaderText: "10% BONU$",
 
     // Telegram Link
-    telegramLink: "https://t.me/Ranwa677",
+    telegramLink: "https://redlotus365.vip/meta",
 
     // Profile Image
     profileImage: "profile.jpg",
 
     // Page Title
-    pageTitle: "GOLDY CRICKET",
+    pageTitle: "REDLOTUS365",
 
     // Heading
-    heading: "GOLDY CRICKET",
+    heading: "REDLOTUS365",
 
     // Badge
-    badgeText: "VIP CHANNEL",
+    badgeText: "VIP BOOK",
 
     // Description
     description: "Accurate Analysis • Match Update • Right Prediction",
 
     // Button Text
-    buttonText: "JOIN TELEGRAM FOR NEW UPDATE",
+    buttonText: "10% Joinging Bonu$",
 
     // Countdown
-    countdownTime: 30,
+    countdownTime: 15,
 
     // Theme
     goldColor: "#FFD700",
