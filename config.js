@@ -5,7 +5,7 @@
 const VIP_CONFIG = {
 
     // Channel Name
-    channelName: "REDLOTUS365🏆",
+    channelName: "predictionss🏆",
     // Loader Text
     loaderText: "10% BONU$",
 
@@ -16,19 +16,19 @@ const VIP_CONFIG = {
     profileImage: "profile.jpg",
 
     // Page Title
-    pageTitle: "REDLOTUS365",
+    pageTitle: "promo",
 
     // Heading
-    heading: "REDLOTUS365",
+    heading: "promo1",
 
     // Badge
-    badgeText: "VIP BOOK",
+    badgeText: "study books",
 
     // Description
     description: "Accurate Analysis • Match Update • Right Prediction",
 
     // Button Text
-    buttonText: "10% Joinging Bonu$",
+    buttonText: "10% J0inging Bonu$",
 
     // Countdown
     countdownTime: 15,
